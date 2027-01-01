@@ -6,7 +6,7 @@
   <link href="https://sunyunzeng.cn/atom.xml" rel="self"/>
   
   <link href="https://sunyunzeng.cn/"/>
-  <updated>2027-01-01T05:10:52.138Z</updated>
+  <updated>2027-01-01T15:11:49.770Z</updated>
   <id>https://sunyunzeng.cn/</id>
   
   <author>
@@ -17,11 +17,36 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>浅谈 Transformer 架构：Attention Is All You Need</title>
+    <link href="https://sunyunzeng.cn/%E6%B5%85%E8%B0%88Transformer%E6%9E%B6%E6%9E%84/"/>
+    <id>https://sunyunzeng.cn/%E6%B5%85%E8%B0%88Transformer%E6%9E%B6%E6%9E%84/</id>
+    <published>2027-01-01T14:00:00.000Z</published>
+    <updated>2027-01-01T15:11:49.770Z</updated>
+    
+    
+    <summary type="html">从&quot;传话游戏&quot;的类比出发，由浅入深讲清 Transformer：为什么 RNN 不行了、Self-Attention 与 QKV 到底在算什么、位置编码的演进、解码器与 KV Cache，以及 2017 原始架构到现代 LLM 的零件替换史</summary>
+    
+    
+    
+    <category term="教程" scheme="https://sunyunzeng.cn/categories/%E6%95%99%E7%A8%8B/"/>
+    
+    
+    <category term="Transformer" scheme="https://sunyunzeng.cn/tags/Transformer/"/>
+    
+    <category term="大模型" scheme="https://sunyunzeng.cn/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
+    
+    <category term="Attention" scheme="https://sunyunzeng.cn/tags/Attention/"/>
+    
+    <category term="深度学习" scheme="https://sunyunzeng.cn/tags/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/"/>
+    
+  </entry>
+  
+  <entry>
     <title>浅谈 MCP 协议：AI 世界的 USB-C 接口</title>
     <link href="https://sunyunzeng.cn/%E6%B5%85%E8%B0%88MCP%E5%8D%8F%E8%AE%AE/"/>
     <id>https://sunyunzeng.cn/%E6%B5%85%E8%B0%88MCP%E5%8D%8F%E8%AE%AE/</id>
     <published>2027-01-01T05:00:00.000Z</published>
-    <updated>2027-01-01T05:10:52.138Z</updated>
+    <updated>2027-01-01T15:11:56.296Z</updated>
     
     
     <summary type="html">从 USB-C 的类比出发，由浅入深讲清 MCP（Model Context Protocol）：为什么需要它、架构与三大原语、JSON-RPC 与两种传输层、2026 无状态化演进，以及安全实践</summary>
@@ -31,9 +56,9 @@
     <category term="教程" scheme="https://sunyunzeng.cn/categories/%E6%95%99%E7%A8%8B/"/>
     
     
-    <category term="MCP" scheme="https://sunyunzeng.cn/tags/MCP/"/>
-    
     <category term="大模型" scheme="https://sunyunzeng.cn/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
+    
+    <category term="MCP" scheme="https://sunyunzeng.cn/tags/MCP/"/>
     
     <category term="AI Agent" scheme="https://sunyunzeng.cn/tags/AI-Agent/"/>
     
@@ -1182,32 +1207,6 @@
     
     
     <category term="Vue" scheme="https://sunyunzeng.cn/tags/Vue/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>LeetCode 524.通过删除字母匹配到字典里最长单词</title>
-    <link href="https://sunyunzeng.cn/LeetCode-524-%E9%80%9A%E8%BF%87%E5%88%A0%E9%99%A4%E5%AD%97%E6%AF%8D%E5%8C%B9%E9%85%8D%E5%88%B0%E5%AD%97%E5%85%B8%E9%87%8C%E6%9C%80%E9%95%BF%E5%8D%95%E8%AF%8D/"/>
-    <id>https://sunyunzeng.cn/LeetCode-524-%E9%80%9A%E8%BF%87%E5%88%A0%E9%99%A4%E5%AD%97%E6%AF%8D%E5%8C%B9%E9%85%8D%E5%88%B0%E5%AD%97%E5%85%B8%E9%87%8C%E6%9C%80%E9%95%BF%E5%8D%95%E8%AF%8D/</id>
-    <published>2019-12-21T03:49:45.000Z</published>
-    <updated>2022-11-05T02:13:35.264Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;h1 id=&quot;题目&quot;&gt;&lt;a href=&quot;#题目&quot; class=&quot;headerlink&quot; title=&quot;题目&quot;&gt;&lt;/a&gt;题目&lt;/h1&gt;&lt;p&gt;给定一个字符串和一个字符串字典，找到字典里面最长的字符串，该字符串可以通过删除给定字符串的某些字符来得到。如果答案不止一个，返回长度最长且字典顺序最小的字符串。如果答案不存在，则返回空字符串。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;示例</summary>
-        
-      
-    
-    
-    
-    <category term="算法题" scheme="https://sunyunzeng.cn/categories/%E7%AE%97%E6%B3%95%E9%A2%98/"/>
-    
-    
-    <category term="LeetCode" scheme="https://sunyunzeng.cn/tags/LeetCode/"/>
     
   </entry>
   
