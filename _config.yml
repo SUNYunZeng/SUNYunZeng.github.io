@@ -28,10 +28,10 @@ new_post_name: :title.md # File name of new posts
 default_layout: post
 titlecase: false # Transform title into titlecase
 
-external_link: 
+external_link:
   enable: true # Open external links in new tab
   field: site # Apply to the whole site
-  exclude: '' 
+  exclude: ''
 
 filename_case: 0
 render_drafts: false
@@ -43,7 +43,7 @@ highlight:
   line_number: true
   auto_detect: false
   tab_replace:
-  
+
 # Home page setting
 # path: Root path for your blogs index page. (default = '')
 # per_page: Posts displayed per page. (0 = disable pagination)
@@ -52,7 +52,7 @@ index_generator:
   path: ''
   per_page: 10
   order_by: -date
-  
+
 # Category & Tag
 default_category: uncategorized
 category_map:
@@ -72,16 +72,16 @@ pagination_dir: page
 
 # Extensions
 ## Plugins: https://hexo.io/plugins/
-## Themes: https://hexo.io/themes/2019 - 2023 
+## Themes: https://hexo.io/themes/2019 - 2023
 theme: butterfly
 
 # Deployment
 ## Docs: https://hexo.io/docs/deployment.html
 deploy:
 - type: git
-  repo: 
+  repo:
     github: git@github.com:SUNYunZeng/SUNYunZeng.github.io.git
-    coding: git@e.coding.net:SUNYunZeng/SUNYunZeng.git
+#    coding: git@e.coding.net:SUNYunZeng/SUNYunZeng.git
     gitee: git@gitee.com:sunyunzeng/SUNYunZeng.github.io.git
   branch: master
 - type: baidu_url_submitter
@@ -117,7 +117,7 @@ neat_js:
   exclude:
   - '*.min.js'
 
- 
+
 # 站内搜索
 jsonContent:
   ignore:
@@ -152,7 +152,7 @@ jsonContent:
   #   permalink: true
   #   excerpt: false
   #   text: false
-  
+
   # 我的猫
 live2d:
   enable: false
@@ -187,7 +187,7 @@ feed:
   icon: icon.png
   autodiscovery: true
   template:
-  
+
 # 博客内容加密
 encrypt:
     enable: true
