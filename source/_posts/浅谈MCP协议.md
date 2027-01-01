@@ -2,7 +2,7 @@
 title: 浅谈 MCP 协议：AI 世界的 USB-C 接口
 comments: true
 toc: true
-sticky: 0
+sticky: 1
 password: ''
 message: 请输入查看密码
 wrong_pass_message: 抱歉，您输入的密码不对，请重试
